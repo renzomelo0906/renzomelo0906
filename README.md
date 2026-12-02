@@ -5,7 +5,8 @@
 <h2 align="center">Hi, I'm Renzo </h2>
 
 <p align="center">
-  Cybersecurity student (Tecnólogo em Cibersegurança) from Brazil · Indie game dev at <b>Gaming Wheat</b>
+· Indie game dev at <b>Gaming Wheat</b>
+· C and C# dev
 </p>
 
 <p align="center">
@@ -21,7 +22,6 @@
 
 ###  About me
 
--  Studying for a **Tecnólogo em Cibersegurança** (Cybersecurity degree)
 -  Building **[Dust Field](https://dustfield.netlify.app/)**, a 2D top-down pixel art game in Godot 4 — every sprite drawn by me in Pixelorama
 -  Currently learning **C#** and **C**
 -  Portuguese (C2) · English (B1) · Spanish (B1)
@@ -34,7 +34,7 @@
 | [**Caderneta**](https://github.com/renzomelo0906/caderneta) | Academic manager for Windows (Electron + React): grades with average formulas, weekly schedule, calendar with reminders and locally encrypted data ([download](https://github.com/renzomelo0906/caderneta/releases/latest)) |
 | [**c-projects**](https://github.com/renzomelo0906/c-projects) | C projects organized by level: junior → pleno → senior |
 
-###  Roadmap
+/*###  Roadmap
 
 - [x] C fundamentals
 - [x] First junior-level C projects
@@ -42,7 +42,7 @@
 - [ ] C# and SQL repositories
 - [x] Dust Field beta
 - [ ] Cybersecurity labs and CTF writeups
-
+*/
 ---
 
 <p align="center"><i>Currently building <a href="https://dustfield.netlify.app/"><b>Dust Field</b></a> 🌾</i></p>
