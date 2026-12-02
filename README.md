@@ -34,15 +34,8 @@
 | [**Caderneta**](https://github.com/renzomelo0906/caderneta) | Academic manager for Windows (Electron + React): grades with average formulas, weekly schedule, calendar with reminders and locally encrypted data ([download](https://github.com/renzomelo0906/caderneta/releases/latest)) |
 | [**c-projects**](https://github.com/renzomelo0906/c-projects) | C projects organized by level: junior → pleno → senior |
 
-/*###  Roadmap
 
-- [x] C fundamentals
-- [x] First junior-level C projects
-- [ ] Mid-level (pleno) C projects
-- [ ] C# and SQL repositories
-- [x] Dust Field beta
-- [ ] Cybersecurity labs and CTF writeups
-*/
+
 ---
 
 <p align="center"><i>Currently building <a href="https://dustfield.netlify.app/"><b>Dust Field</b></a> 🌾</i></p>
